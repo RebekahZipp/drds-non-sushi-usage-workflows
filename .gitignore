@@ -1,0 +1,17 @@
+Raw/
+Outputs/
+*.xlsx
+*.xls
+*.csv
+*.zip
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/
+~$*
+*.rds
+*.RDS
+*.pem
+*.key
+*Credentials*
+*credentials*
