@@ -6,6 +6,7 @@ Non-SUSHI describes collection; COUNTER describes the measurement standard. Pres
 
 | Workflow | Source | Output | Status |
 |---|---|---|---|
+| Reaxys | Proprietary department CSV | Legacy Overview workbook and QA | Historical reconciliation passed; CELUS testing pending |
 | TeachingBooks | Proprietary monthly Excel | Monthly usage CSV | Existing workflow; template publication separate |
 | Knovel | Native R5 PR_P1 | Annual PR import-alias CSV | Existing workflow; reconcile CELUS |
 | Knovel supplementary | Vendor usage and activity | Separate measures | Pending repository adapter |
@@ -30,12 +31,17 @@ Missing is not zero. Duplicate copies are skipped; conflicting measurements stop
 
 See [Operations](docs/operations.md) and [ERM handoff](docs/erm-handoff.md).
 
+## Reaxys
+
+See [workflow and validation](docs/reaxys_workflow.md), [metric crosswalk](docs/reaxys_metric_crosswalk.csv), and [R adapter](R/reaxys_normalize.R). No production reports or identifiers are included.
+
 ## Tests
 
 Run from repository root:
 
 ```sh
 Rscript tests/test_usage_workflows.R
+Rscript tests/test_reaxys_workflow.R
 ```
 
 Tests generate synthetic fixtures locally; no production data or credentials. Test execution is not yet verified for this repository.
