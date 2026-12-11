@@ -1,0 +1,26 @@
+vendor,legacy
+Users:Sum,Total Users
+Users:Named,Total Named Users
+Users:Anonymous,Total Anonymous Users
+Search Sessions,Search Sessions
+Search Stations,Search Stations
+All Searches,All Searches
+Reaction Searches,Searches Reactions
+R-Batch searches,R-Batch Searches
+Total published plans,SynthesisPlan (published)
+Total predicted plans,SynthesisPlan (predicted)
+Bioactivity Searches,Bioactivity Searches
+B-Batch searches,B-Batch Searches
+Substance Searches,Searches Substances
+S-Batch searches,S-Batch Searches
+Citation Searches,Searches Citations
+C-Batch searches,C-Batch Searches
+History R/B/S/C Searches,History R/B/S/C Searches
+Link-in Searches,Link-in Searches
+Alert Searches,Alert Searches
+R-Exports,R-Exports
+R-Exported,R-Exported
+S-Exports,S-Exports
+S-Exported,S-Exported
+C-Exports,C-Exports
+C-Exported,C-Exported
